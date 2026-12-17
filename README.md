@@ -56,7 +56,33 @@
 ### Step 11:
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    double math, science, english, average;
+    char grade;
+    printf("Enter marks for Math, Science, and English: ");
+    scanf("%lf %lf %lf", &math, &science, &english);
+    average = (math + science + english) / 3.0;
+    if (average >= 50.0) {
+        if (average >= 75.0) {
+            if (average >= 90.0) {
+                grade = 'A';
+            } else {
+                grade = 'B';
+            }
+        } else {
+            grade = 'C';
+        }
+    } else {
+        grade = 'F';
+    }
+    printf("Average Marks: %.2lf\n", average);
+    printf("Grade: %c\n", grade);
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8793e562-f19d-49e2-9dad-86f446fa3476" />
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -88,7 +114,17 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+#include <stdio.h>
+
+int main() {
+    int num = 15;
+    for (int i = 1; i <= 10; i++) {
+        printf("%d * %d = %d\n", num, i, num * i);
+    }
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/405d73cb-e4d3-4a5e-ae4a-aed975d707f6" />
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -131,7 +167,31 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    int num, isPrime = 1;
+    printf("Enter a positive integer: ");
+    scanf("%d", &num);
+    if (num <= 1) {
+        isPrime = 0;
+    } else {
+        for (int i = 2; i <= num / 2; i++) {
+            if (num % i == 0) {
+                isPrime = 0;
+                break;
+            }
+        }
+    }
+    if (isPrime) {
+        printf("%d is a prime number.\n", num);
+    } else {
+        printf("%d is not a prime number.\n", num);
+    }
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/60caad79-6950-4cfe-84fa-715d15c908e8" />
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -140,13 +200,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-2- Module 2 - FoC
 # Ex.No:9
   Generate the C code to display the pattern below.  
- ``` 
  12345  
  2   4  
  3   3  
  4   2  
  54321
- ```
 # Date : 
 # Aim:
  To build a C program that prints the required numeric pattern for a given value of n using nested loops.
@@ -179,7 +237,29 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+int main() {
+    int n = 5;
+    for (int i = 1; i <= n; i++) {
+        for (int j = 1; j <= n; j++) {
+            if (i == 1) {
+                printf("%d", j);
+            } else if (i == n) {
+                printf("%d", n - j + 1);
+            } else if (j == 1) {
+                printf("%d", i);
+            } else if (j == n) {
+                printf("%d", n - i + 1);
+            } else {
+                printf(" ");
+            }
+        }
+        printf("\n");
+    }
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ac3c89fb-0b26-4443-a9a9-a44c5951f96d" />
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -232,6 +312,28 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+#Program:
+#include <stdio.h>
+
+int main() {
+    int n = 8;
+    for (int i = 1; i <= n; i++) {
+        for (int s = 1; s <= n - i; s++) {
+            printf("  ");
+        }
+        for (int j = n - i + 1; j <= n - 1; j++) {
+            printf("%d ", j);
+        }
+        printf("0");
+        for (int j = n - 1; j >= n - i + 1; j--) {
+            printf(" %d", j);
+        }
+        printf("\n");
+    }
+    return 0;
+}
+#Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a9e5017c-4632-4edb-93ca-74296595f890" />
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
